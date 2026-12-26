@@ -4,6 +4,8 @@ Planeje uma noite de observação no Android. Compare a previsão de nuvens com 
 
 **[Baixar Luzeiro Zenith 3.1](./apk/Luzeiro-Zenith-3.1.apk?raw=true)** · Android 8 ou superior
 
+O Android é a plataforma principal. Acompanhe as versões na [branch Android](https://github.com/kklielfp/Luzeiro/tree/Android). Para Linux, consulte [Luzeiro Desktop 1.0.0 na branch PC](https://github.com/kklielfp/Luzeiro/tree/PC).
+
 Na aba **Céu**, toque no nome do alvo para ver o mapa e o tempo estimado de observação. A estrela fixa o alvo no topo quando ele estiver visível. Em **Esta noite**, confira o horário indicado para cada posição.
 
 ## Versões para Android
