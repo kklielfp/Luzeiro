@@ -1,6 +1,6 @@
-# Luzeiro Desktop 1.0.0
+# Luzeiro Desktop 1.0.2
 
-Primeira edição oficial para PC · Linux amd64 · Debian 13 e derivados compatíveis
+Edição para PC · Linux amd64 · Debian 13 e derivados compatíveis
 
 **[Android · plataforma principal](https://github.com/kklielfp/Luzeiro/tree/Android)** · [Visão geral](https://github.com/kklielfp/Luzeiro)
 
@@ -12,17 +12,17 @@ O instalador desta edição está em distribuição privada. Esta branch contém
 
 ## Uso
 
-Após instalar o pacote, abra **Luzeiro** pelo menu de aplicativos ou execute `luzeiro`. O modo padrão usa o Chromium, Google Chrome ou Brave instalado. A atualização da alfa usa o mesmo caminho de aplicativo. Favoritos e coordenadas ficam no perfil do navegador escolhido.
+Após instalar o pacote, abra **Luzeiro** pelo menu de aplicativos ou execute `luzeiro`. O WebKitGTK é o motor padrão e sua biblioteca é uma dependência do pacote. Para copiar os dados da previsão, use **Ver resposta JSON**.
 
-Para testar o modo experimental, instale `libwebkit2gtk-4.1-0` e execute `luzeiro --webkit`. Ele usa dados locais separados e permite selecionar o JSON da previsão para copiar. A interface gráfica desse modo ainda precisa de validação no notebook.
+Use `luzeiro --chromium` para abrir com Chromium, Chrome ou Brave, se instalado. Cada motor tem seu próprio perfil. Favoritos, tema e coordenadas do navegador anterior não migram automaticamente.
 
 ## Memória
 
 Execute um teste por vez, com a janela aberta por cinco minutos e o mesmo estado de carregamento do satélite.
 
 ```bash
-luzeiro --medir chromium
-luzeiro --medir webkit
+luzeiro --medir          # WebKitGTK
+luzeiro --medir chromium # opcional
 ```
 
 Cada execução abre um perfil temporário e soma o PSS dos processos descendentes. Feche a janela ao final. Descarte leituras incompletas. A meta de até 200 MiB em repouso ainda não foi confirmada.
