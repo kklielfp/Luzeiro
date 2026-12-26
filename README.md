@@ -1,29 +1,34 @@
-# Luzeiro
+# Luzeiro Desktop 1.0.0
 
-Planeje uma noite de observação no Android. Compare a previsão de nuvens com as imagens do GOES-East, escolha um alvo pelo Zenith Watch e nivele o tripé.
+Primeira edição oficial para PC · Linux amd64 · Debian 13 e derivados compatíveis
 
-**[Baixar Luzeiro Zenith 3.1](./apk/Luzeiro-Zenith-3.1.apk?raw=true)** · Android 8 ou superior
+**[Android · plataforma principal](https://github.com/kklielfp/Luzeiro/tree/Android)** · [Visão geral](https://github.com/kklielfp/Luzeiro)
 
-Na aba **Céu**, toque no nome do alvo para ver o mapa e o tempo estimado de observação. A estrela fixa o alvo no topo quando ele estiver visível. Em **Esta noite**, confira o horário indicado para cada posição.
+O Luzeiro reúne a previsão por hora, a imagem GOES-East e a posição dos alvos do Zenith Watch. Selecione um dos 22 objetos do catálogo para abrir a carta celeste. Clique em **Ampliar alvo** para ver a ilustração.
 
-## Versões para Android
+## Distribuição
 
-| Versão | Novidades |
-| --- | --- |
-| [3.1](./apk/Luzeiro-Zenith-3.1.apk?raw=true) | Mapa por alvo, zoom ilustrado, favoritos fixados e janela de observação |
-| [3.0](./apk/Luzeiro-Zenith-3.0.apk?raw=true) | Zenith Watch, bússola e nível de bolha calibrável |
-| [2.0.3](./apk/Luzeiro-2.0.3.apk?raw=true) | Correção de instalação da série original |
-| [2.0.2](./apk/Luzeiro-2.0.2.apk?raw=true) | Arquivo histórico com falha de instalação relatada |
-| [2.0.1](./apk/Luzeiro-2.0.1.apk?raw=true) | Primeiro APK. Falha de instalação relatada |
+O instalador desta edição está em distribuição privada. Esta branch contém a documentação do PC.
 
-A 3.1 atualiza a 3.0 diretamente. As versões 2.x usam outro identificador e ficam instaladas separadamente.
+## Uso
 
-[Histórico de alterações](CHANGELOG.md) · [SHA-256 dos APKs](SHA256SUMS)
+Após instalar o pacote, abra **Luzeiro** pelo menu de aplicativos ou execute `luzeiro`. O modo padrão usa o Chromium, Google Chrome ou Brave instalado. A atualização da alfa usa o mesmo caminho de aplicativo. Favoritos e coordenadas ficam no perfil do navegador escolhido.
+
+Para testar o modo experimental, instale `libwebkit2gtk-4.1-0` e execute `luzeiro --webkit`. Ele usa dados locais separados e permite selecionar o JSON da previsão para copiar. A interface gráfica desse modo ainda precisa de validação no notebook.
+
+## Memória
+
+Execute um teste por vez, com a janela aberta por cinco minutos e o mesmo estado de carregamento do satélite.
+
+```bash
+luzeiro --medir chromium
+luzeiro --medir webkit
+```
+
+Cada execução abre um perfil temporário e soma o PSS dos processos descendentes. Feche a janela ao final. Descarte leituras incompletas. A meta de até 200 MiB em repouso ainda não foi confirmada.
 
 ## Dados e limites
 
-A cobertura de nuvens é uma estimativa do [Open-Meteo](https://open-meteo.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). As imagens do GOES-East via NASA GIBS têm horário próprio. Confira o atraso antes de decidir sair.
+A área de observação é Fortaleza e arredores, com localização manual e horário UTC−3. O [Open-Meteo](https://open-meteo.com/) recebe o ponto para estimar a cobertura de nuvens ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). A NASA GIBS recebe a região da imagem GOES-East. Confira o atraso da imagem separadamente. A previsão em cache vale por até 30 minutos.
 
-O Zenith Watch calcula posições localmente com Astronomy Engine e o catálogo [zenith-watch](https://github.com/kklielfp/zenith-watch). Sem previsão recente, a lista considera apenas as condições astronômicas.
-
-Este repositório distribui os aplicativos e o histórico de versões. O código-fonte do Luzeiro é fechado.
+A carta usa Astronomy Engine e o catálogo [Zenith Watch](https://github.com/kklielfp/zenith-watch). Sem previsão recente, a classificação é astronômica. As ilustrações são artísticas e sem escala. Bússola e nível permanecem no Android.
