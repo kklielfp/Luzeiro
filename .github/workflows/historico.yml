@@ -20,7 +20,7 @@ jobs:
           set -euo pipefail
           mkdir -p apk
           for f in SHA256SUMS CHANGELOG.md apk/Luzeiro-{2.0.1,2.0.2,2.0.3,Zenith-3.0,Zenith-3.1}.apk; do
-            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/$f?ref=$GITHUB_SHA" > "$f"
+            gh api "repos/$GH_REPO/contents/$f?ref=$GITHUB_SHA" --jq .content | base64 --decode > "$f"
           done
           sha256sum -c SHA256SUMS
           for v in 2.0.1 2.0.2 2.0.3 3.0 3.1; do
@@ -33,7 +33,7 @@ jobs:
             if [[ $v == 2.0.[12] ]]; then flags+=(--prerelease); fi
             if [[ $v == 3.1 ]]; then flags=(--latest); fi
             if ! gh release view "v$v" >/dev/null 2>&1; then
-              gh release create "v$v" "apk/$file" --target "$GITHUB_SHA" --title "${file%.apk}" --notes-file notes.md "${flags[@]}"
+              gh release create "v$v" "apk/$file" --target "$GITHUB_SHA" --title "Luzeiro ${v/3./Zenith 3.}" --notes-file notes.md "${flags[@]}"
             fi
             gh release view "v$v" --json assets --jq '.assets[].name' | grep -Fx "$file"
           done
