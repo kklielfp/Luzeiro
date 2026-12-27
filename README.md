@@ -12,7 +12,15 @@ O **Catálogo** reúne 26 alvos. A linha do tempo indica quando a Lua, o Sol e o
 
 ## Distribuição
 
-O instalador desta edição está em distribuição privada. Esta branch contém a documentação do PC.
+**[Baixar Luzeiro Desktop 1.1.0 para Linux amd64](./deb/Luzeiro-Desktop-1.1.0-amd64.deb?raw=true)** · [SHA-256](./SHA256SUMS)
+
+No diretório do download, execute
+
+```bash
+echo '1394854a24610f1c63d99c490048a1539ebf8a2a1589ae30262c56dcc4571e16  Luzeiro-Desktop-1.1.0-amd64.deb' | sha256sum -c - && sudo apt install ./Luzeiro-Desktop-1.1.0-amd64.deb
+```
+
+O pacote estável pode coexistir com o Unstable. Foco e OnStep continuam exclusivos da edição experimental privada.
 
 ## Uso
 
