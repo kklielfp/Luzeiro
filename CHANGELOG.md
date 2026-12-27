@@ -1,6 +1,14 @@
 # Histórico do Luzeiro para Android
 
-Todos os cinco APKs foram lançados em 25 de dezembro de 2026, no horário de Fortaleza.
+## 3.2 · Zenith · 27/12/2026
+
+O **Catálogo** reúne 26 alvos. A linha do tempo indica quando a Lua, o Sol e os sete planetas ficam acima do horizonte entre 16h e 8h, em UTC−3. Selecione um horário para consultar o mapa ou ampliar a ilustração.
+
+**Minhas fotos** importa JPEG, PNG e WebP para álbuns locais. A Lua tem as categorias Normal, Mineral, Eclipse Lunar e Eclipse Solar. Mantenha os originais. Os dados dependem do perfil usado e não são sincronizados.
+
+O pacote `br.ce.luzeiro.zenith32` instala em paralelo à série 3.0–3.1 e usa um novo certificado (SHA-256 `f3554d1b729a8d4e2542a9ad4564a977eeff87808e086c918bba65c6f9e3ee69`). Verificação de assinatura e alinhamento concluída. Teste físico pendente.
+
+As cinco versões anteriores foram publicadas em 25/12/2026.
 
 ## 3.1 · Zenith
 
