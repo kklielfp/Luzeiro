@@ -1,0 +1,44 @@
+name: Publicar Zenith 3.2
+on:
+  push:
+    branches: [Android]
+    paths: ['.github/workflows/publicar-zenith-32.yml']
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dbf580c566fcdf8b8aaa50fb0f8cb9e03bb02fa8
+          persist-credentials: false
+      - name: Conferir APK e publicar versão
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: kklielfp/Luzeiro
+        run: |
+          set -eu
+          cp apk/Luzeiro-Zenith-3.2.apk .
+          echo '059a51960ad24deb62b7606a5b50bca1b6d4614337c7523945d44d9daf9f2dbf  Luzeiro-Zenith-3.2.apk' > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          cat > notas.md <<'END'
+          **Android 8 ou superior** · Baixe o arquivo Luzeiro-Zenith-3.2.apk.
+
+          A versão 3.2 instala ao lado da 3.1 com outro identificador e certificado. Mantenha a versão anterior para preservar os dados dela. Não há migração automática.
+
+          - Catálogo com 26 alvos, mapas celestes e ilustrações.
+          - Horários do Sol, Lua e sete planetas para o ponto escolhido em Fortaleza.
+          - Galeria local por alvo com quatro categorias lunares. Guarde as fotos originais.
+
+          Pacote `br.ce.luzeiro.zenith32` · versão 32. Confira o SHA-256 no arquivo anexo.
+          END
+          if ! gh release view v3.2 >/dev/null 2>&1; then
+            gh release create v3.2 Luzeiro-Zenith-3.2.apk SHA256SUMS.txt --target dbf580c566fcdf8b8aaa50fb0f8cb9e03bb02fa8 --title "Luzeiro Zenith 3.2 · Android" --notes-file notas.md --latest
+          fi
+          gh release view v3.2 --json url,isDraft,isPrerelease,assets --jq '{url,isDraft,isPrerelease,files:[.assets[].name]}'
+          gh release download v3.2 -D conferir -p Luzeiro-Zenith-3.2.apk -p SHA256SUMS.txt
+          cmp SHA256SUMS.txt conferir/SHA256SUMS.txt
+          cd conferir
+          sha256sum -c SHA256SUMS.txt
