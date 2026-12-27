@@ -2,9 +2,15 @@
 
 Planeje uma noite de observação no Android. Compare a previsão de nuvens com as imagens do GOES-East, escolha um alvo pelo Zenith Watch e nivele o tripé.
 
-**[Baixar Luzeiro Zenith 3.1](./apk/Luzeiro-Zenith-3.1.apk?raw=true)** · Android 8 ou superior
+**[Baixar Luzeiro Zenith 3.2](./apk/Luzeiro-Zenith-3.2.apk?raw=true)** · Android 8 ou superior
 
-O Android é a plataforma principal. Acompanhe as versões na [branch Android](https://github.com/kklielfp/Luzeiro/tree/Android). Para Linux, consulte [Luzeiro Desktop 1.0.0 na branch PC](https://github.com/kklielfp/Luzeiro/tree/PC).
+**Instalação separada.** O 3.2 usa outro pacote e outro certificado. Pode manter o 3.1 instalado. Os dados não migram automaticamente.
+
+O **Catálogo** reúne 26 alvos. A linha do tempo indica quando a Lua, o Sol e os sete planetas ficam acima do horizonte entre 16h e 8h, em UTC−3. Selecione um horário para consultar o mapa ou ampliar a ilustração.
+
+**Minhas fotos** importa JPEG, PNG e WebP para álbuns locais. A Lua tem as categorias Normal, Mineral, Eclipse Lunar e Eclipse Solar. Mantenha os originais. Os dados dependem do perfil usado e não são sincronizados.
+
+O Android é a plataforma principal. Acompanhe as versões na [branch Android](https://github.com/kklielfp/Luzeiro/tree/Android). Para Linux, consulte [Luzeiro Desktop 1.1.0 na branch PC](https://github.com/kklielfp/Luzeiro/tree/PC).
 
 Na aba **Céu**, toque no nome do alvo para ver o mapa e o tempo estimado de observação. A estrela fixa o alvo no topo quando ele estiver visível. Em **Esta noite**, confira o horário indicado para cada posição.
 
@@ -12,6 +18,7 @@ Na aba **Céu**, toque no nome do alvo para ver o mapa e o tempo estimado de obs
 
 | Versão | Novidades |
 | --- | --- |
+| [3.2](./apk/Luzeiro-Zenith-3.2.apk?raw=true) | Catálogo, horários e galeria por alvo |
 | [3.1](./apk/Luzeiro-Zenith-3.1.apk?raw=true) | Mapa por alvo, zoom ilustrado, favoritos fixados e janela de observação |
 | [3.0](./apk/Luzeiro-Zenith-3.0.apk?raw=true) | Zenith Watch, bússola e nível de bolha calibrável |
 | [2.0.3](./apk/Luzeiro-2.0.3.apk?raw=true) | Correção de instalação da série original |
