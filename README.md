@@ -1,10 +1,14 @@
-# Luzeiro Desktop 1.0.2
+# Luzeiro Desktop 1.1.0
 
 Edição para PC · Linux amd64 · Debian 13 e derivados compatíveis
 
 **[Android · plataforma principal](https://github.com/kklielfp/Luzeiro/tree/Android)** · [Visão geral](https://github.com/kklielfp/Luzeiro)
 
-O Luzeiro reúne a previsão por hora, a imagem GOES-East e a posição dos alvos do Zenith Watch. Selecione um dos 22 objetos do catálogo para abrir a carta celeste. Clique em **Ampliar alvo** para ver a ilustração.
+O Luzeiro reúne a previsão por hora, a imagem GOES-East e a posição dos alvos do Zenith Watch. 
+
+O **Catálogo** reúne 26 alvos. A linha do tempo indica quando a Lua, o Sol e os sete planetas ficam acima do horizonte entre 16h e 8h, em UTC−3. Selecione um horário para consultar o mapa ou ampliar a ilustração.
+
+**Minhas fotos** importa JPEG, PNG e WebP para álbuns locais. A Lua tem as categorias Normal, Mineral, Eclipse Lunar e Eclipse Solar. Mantenha os originais. Os dados dependem do perfil usado e não são sincronizados.
 
 ## Distribuição
 
