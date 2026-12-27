@@ -10,7 +10,9 @@ O **Catálogo** reúne 26 alvos. A linha do tempo indica quando a Lua, o Sol e o
 
 **Minhas fotos** importa JPEG, PNG e WebP para álbuns locais. A Lua tem as categorias Normal, Mineral, Eclipse Lunar e Eclipse Solar. Mantenha os originais. Os dados dependem do perfil usado e não são sincronizados.
 
-O Android é a plataforma principal. Acompanhe as versões na [branch Android](https://github.com/kklielfp/Luzeiro/tree/Android). Para Linux, consulte [Luzeiro Desktop 1.1.0 na branch PC](https://github.com/kklielfp/Luzeiro/tree/PC).
+O Android é a plataforma principal. Acompanhe as versões na [branch Android](https://github.com/kklielfp/Luzeiro/tree/Android). 
+
+**[Baixar Luzeiro Desktop 1.1.0 para Linux amd64 (.deb)](https://github.com/kklielfp/Luzeiro/raw/refs/heads/PC/deb/Luzeiro-Desktop-1.1.0-amd64.deb)** · Consulte [Luzeiro Desktop 1.1.0 na branch PC](https://github.com/kklielfp/Luzeiro/tree/PC).
 
 Na aba **Céu**, toque no nome do alvo para ver o mapa e o tempo estimado de observação. A estrela fixa o alvo no topo quando ele estiver visível. Em **Esta noite**, confira o horário indicado para cada posição.
 
